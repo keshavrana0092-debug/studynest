@@ -16,7 +16,7 @@
 <link rel="stylesheet" href="css/style.css">
 <!-- Google Analytics 4 (Measurement ID is set in js/analytics.js) -->
 <script src="js/analytics.js"></script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "StudyNest", "url": "https://keshavrana0092-debug.github.io/studynest/", "description": "Verified student accommodation in Melbourne for international students."}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "StudyNest", "url": "https://YOUR-USERNAME.github.io/studynest/", "description": "Verified student accommodation in Melbourne for international students."}</script>
 </head>
 <body data-page="">
 <a class="skip" href="#main">Skip to content</a>
@@ -24,7 +24,7 @@
   <nav class="container nav" aria-label="Main">
     <a class="logo" href="index.html"><span class="logo-mark"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m3 11 9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-5h4v5"/></svg></span>StudyNest</a>
     <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">&#9776;</button>
-    <ul class="nav-links"><li><a href="index.html">Home</a></li><li><a href="find-a-room.html">Find a Room</a></li><li><a href="student-housing-near-university-of-melbourne.html">Universities</a></li><li><a href="guide-avoid-rental-scams.html">Renting Guide</a></li><li><a href="about.html" aria-current="page">About</a></li><li><a href="contact.html">Contact</a></li><li><a class="btn btn-primary btn-sm" style="color:#fff" href="find-a-room.html" data-cta="nav_find_room">Find a room</a></li></ul>
+    <ul class="nav-links"><li><a href="index.html">Home</a></li><li><a href="find-a-room.html">Find a Room</a></li><li><a href="index.html#universities">Universities</a></li><li><a href="guide-avoid-rental-scams.html">Renting Guide</a></li><li><a href="about.html" aria-current="page">About</a></li><li><a href="contact.html">Contact</a></li><li><a class="btn btn-primary btn-sm" style="color:#fff" href="find-a-room.html" data-cta="nav_find_room">Find a room</a></li></ul>
   </nav>
 </header>
 <main id="main">
@@ -70,6 +70,11 @@
 </main>
 <footer class="site-footer">
   <div class="container">
+    <form class="newsletter" data-lead="newsletter" aria-label="Newsletter sign-up">
+      <div><h4 style="margin-bottom:.2rem">Get the free Melbourne Arrival Checklist</h4><p style="margin:0">Join our email list for the checklist, new verified rooms and renting tips before your semester starts.</p></div>
+      <div class="nl-row"><label class="sr" for="nl-email">Email address</label><input id="nl-email" name="email" type="email" required placeholder="Your email address" autocomplete="email"><button class="btn btn-primary" type="submit">Send me the checklist</button></div>
+      <div class="form-success" role="status">Thanks! Check your inbox for the checklist. (Prototype: no email is actually sent.)</div>
+    </form>
     <div class="footer-grid">
       <div>
         <a class="logo" href="index.html" style="color:#fff"><span class="logo-mark"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m3 11 9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-5h4v5"/></svg></span>StudyNest</a>
@@ -86,5 +91,6 @@
   </div>
 </footer>
 <script src="js/main.js"></script>
+<script src="js/assistant.js"></script>
 </body>
 </html>
