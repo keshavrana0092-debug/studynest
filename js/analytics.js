@@ -5,7 +5,7 @@
    (GA4 > Admin > Data streams > your web stream > Measurement ID).
    This is the ONLY line you need to change. Every page loads this file.
    ============================================================ */
-var GA_MEASUREMENT_ID = 'G-XXXXXXXXXX';
+var GA_MEASUREMENT_ID = 'G-46JBWW0Q3C';
 
 (function () {
   window.dataLayer = window.dataLayer || [];
